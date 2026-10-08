@@ -211,6 +211,7 @@ PRODUCT_PACKAGES += \
     libstagefright_softomx_plugin.vendor
 
 # Display
+ifneq ($(TARGET_PIPA_MAINLINE),true)
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.display.composer-service
 
@@ -221,6 +222,7 @@ PRODUCT_PACKAGES += \
 
 PRODUCT_PACKAGES += \
     vendor.qti.hardware.memtrack-service
+endif
 
 # Dolby VNDK libs
 PRODUCT_PACKAGES += \
